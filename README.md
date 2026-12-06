@@ -270,3 +270,7 @@ Bu külliyat, ortak bir hafıza inşa etme davasıdır. Her Türkmen evladının
 ## ⚖️ Lisans ve Telif
 © 2026 | **Atlas-i Turkmen Projesi** - Medeniyetin Dijital Muhafızı
 Bu arşivdeki içerikler, kaynak gösterilmek kaydıyla kültürel mirasın yayılması amacıyla serbestçe kullanılabilir.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
